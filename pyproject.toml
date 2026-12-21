@@ -1,0 +1,9 @@
+[project]
+name = "bakong-demo"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.168.3",
+    "qrcode[pil]>=8.3.1",
+    "uvicorn>=0.58.0",
+]
